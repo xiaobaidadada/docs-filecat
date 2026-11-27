@@ -56,7 +56,7 @@ export const home_i18n = {
             {
                 icon: 'editor',
                 title: 'Multi-format Editor',
-                desc: 'Write code and sketch mind maps in the browser, with a Typora-style what-you-see-is-what-you-get Markdown editor.',
+                desc: 'Write code and sketch mind maps in the browser, with a Typora-style what-you-see-is-what-you-get Markdown editor、Office(excel ppt doc) Editor.',
             },
             {
                 icon: 'monitor',
@@ -124,7 +124,7 @@ export const home_i18n = {
             {
                 icon: 'editor',
                 title: '多格式编辑器',
-                desc: '在浏览器里写代码、做思维导图，还有类 Typora 的 Markdown 所见即所得编辑体验。',
+                desc: '在浏览器里写代码、做思维导图，还有类 Typora 的 Markdown 所见即所得编辑体验，支持office(doc excel ppt) 编辑器。',
             },
             {
                 icon: 'monitor',
