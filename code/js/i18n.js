@@ -10,7 +10,7 @@ export const home_i18n = {
         badge_label: 'release',
 
         // hero 主标题的品牌名固定，不翻译
-        desc: 'A self-hosted file server you can set up in minutes. Manage files, edit code, talk to an AI assistant, and open a remote terminal — all from one place.',
+        desc: 'A self-hosted file server you can set up in minutes. Manage files, preview and edit almost anything — code, Markdown, Office docs, e-books, images and PDF — plus an AI assistant and a remote terminal, all from one place.',
 
         btn_docs: 'View Docs',
         btn_github: 'GitHub',
@@ -77,7 +77,7 @@ export const home_i18n = {
     'zh-CN': {
         badge_label: 'release',
 
-        desc: '一个帮助你快速搭建文件服务器的开源工具，内置文件管理、在线编辑、AI 助手、远程终端与内网穿透，让服务器操作像本地一样顺手。',
+        desc: '一个帮助你快速搭建文件服务器的开源工具，内置文件管理、在线编辑、AI 助手、远程终端与内网穿透。代码、Markdown、Office 文档、电子书、图片、PDF 都能直接在浏览器里看和改，让服务器操作像本地一样顺手。',
 
         btn_docs: '查看文档',
         btn_github: 'GitHub',
